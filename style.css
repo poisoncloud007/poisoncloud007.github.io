@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech&display=swap');
+body {
+  font-family: "Share Tech", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color:aliceblue;
+  background-image: linear-gradient(to right, rgb(55,55,55), rgb(0,0,0));
+  height:100vh;
+  text-align: center;
+}
+.TOP-img{
+    height: 100px
+}
+.Computer-img{
+    height: 100px;
+}
+.pride-img{
+    transform: rotate(90deg);
+    margin-top: 100px;
+}
